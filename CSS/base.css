@@ -1,0 +1,53 @@
+:root {
+  /* Cores */
+  --color-primary: #2563eb;
+  --color-primary-light: #60a5fa;
+  --color-primary-dark: #1d4ed8;
+
+  --color-secondary: #1e293b;
+  --color-secondary-light: #334155;
+  --color-secondary-dark: #0f172a;
+
+  --color-neutral-light: #f8fafc;
+  --color-neutral: #e2e8f0;
+  --color-neutral-dark: #94a3b8;
+
+  /* Tipografia e espaçamentos */
+  --font-base: "Poppins", sans-serif;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-xxl: 32px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 48px;
+  --spacing-xxl: 64px;
+
+  --border-radius: 10px;
+  --transition: 0.3s ease;
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-base);
+  background: var(--color-neutral-light);
+  color: var(--color-secondary-dark);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-lg) 0;
+}
